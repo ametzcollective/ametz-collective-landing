@@ -1,0 +1,99 @@
+.nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  min-height: 80px;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition:
+    background 0.5s ease,
+    border-color 0.5s ease,
+    min-height 0.4s ease,
+    box-shadow 0.5s ease;
+}
+
+.nav.scrolled {
+  background: rgba(253, 252, 248, 0.95);
+  border-bottom-color: var(--color-divider);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 1px 24px rgba(13, 12, 10, 0.06);
+  min-height: 68px;
+}
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 96px;
+  display: block;
+  transition: height 0.4s ease;
+}
+
+.nav.scrolled .logoImg {
+  height: 68px;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.links li a {
+  color: rgba(234, 230, 223, 0.75);
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  padding: 8px 0;
+}
+
+.links li a:hover {
+  color: var(--color-accent);
+}
+
+/* On scroll: nav is light — links turn dark */
+.nav.scrolled .links li a {
+  color: var(--color-heading);
+}
+
+.nav.scrolled .links li a:hover {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 20px;
+  }
+
+  .links {
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+  }
+
+  .links li a {
+    font-size: 0.6rem;
+  }
+
+  .logoImg {
+    height: 72px;
+  }
+
+  .nav.scrolled .logoImg {
+    height: 60px;
+  }
+}

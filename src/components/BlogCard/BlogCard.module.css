@@ -1,0 +1,68 @@
+.card {
+  background: var(--color-bg);
+  padding: 36px 32px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1 1 300px;
+  max-width: 400px;
+  transition: background 0.35s ease;
+  text-align: left;
+}
+
+.card:hover {
+  background: var(--color-bg-alt);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-heading);
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+}
+
+.date {
+  font-size: 0.62rem;
+  color: var(--color-accent);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  order: -1;
+}
+
+.excerpt {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  line-height: 1.9;
+  flex: 1;
+  font-weight: 300;
+}
+
+.link {
+  color: var(--color-heading);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 8px;
+  transition: color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link::after {
+  content: '→';
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.card:hover .link::after {
+  transform: translateX(4px);
+}
+
+.link:hover {
+  color: var(--color-accent);
+}

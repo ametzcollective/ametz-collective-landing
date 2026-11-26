@@ -1,0 +1,68 @@
+/* src/styles/variables.css */
+:root {
+  /* Surfaces */
+  --color-bg: #FDFCF8;
+  --color-bg-alt: #F3F0E8;
+  --color-bg-dark: #0D0C0A;
+  --color-bg-dark-surface: #141210;
+
+  /* Text on light */
+  --color-heading: #0D0C0A;
+  --color-text: #514D47;
+  --color-muted: #9A958D;
+
+  /* Text on dark */
+  --color-heading-on-dark: #EAE6DF;
+  --color-text-on-dark: #7A746C;
+
+  /* Accent */
+  --color-accent: #BFA880;
+
+  /* Dividers */
+  --color-divider: #E6E2DA;
+  --color-divider-dark: #252220;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-main: var(--font-sans);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  color: var(--color-text);
+  font-size: 1em;
+  line-height: 1.85;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Sections anchored below fixed nav */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* GSAP manages [data-reveal] — start hidden */
+[data-reveal] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

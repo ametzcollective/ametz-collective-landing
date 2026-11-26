@@ -1,0 +1,19 @@
+.footer {
+  background: var(--color-bg-dark);
+  padding: 48px 24px;
+  text-align: center;
+  font-size: 0.62rem;
+  color: var(--color-text-on-dark);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  font-weight: 500;
+  color: var(--color-accent);
+  letter-spacing: 0.18em;
+}

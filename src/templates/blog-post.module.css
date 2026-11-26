@@ -1,0 +1,125 @@
+.article {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px clamp(80px, 10vw, 120px);
+  padding-top: calc(80px + clamp(40px, 6vw, 72px)); /* nav clearance + breathing room */
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-muted);
+  text-decoration: none;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 52px;
+  transition: color 0.3s ease;
+}
+
+.back:hover {
+  color: var(--color-heading);
+}
+
+.featuredImage {
+  display: block;
+  width: 100%;
+  margin: 0 0 48px;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+}
+
+.header {
+  margin-bottom: 52px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.title {
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  font-weight: 300;
+  color: var(--color-heading);
+  line-height: 1.15;
+  margin-bottom: 20px;
+  letter-spacing: 0.01em;
+}
+
+.date {
+  font-size: 0.62rem;
+  color: var(--color-accent);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  display: block;
+  text-transform: uppercase;
+}
+
+.body {
+  font-size: 1.025rem;
+  color: var(--color-text);
+  line-height: 2;
+  font-weight: 300;
+}
+
+.body h2 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--color-heading);
+  margin: 48px 0 16px;
+  letter-spacing: 0.01em;
+}
+
+.body h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  margin: 36px 0 12px;
+}
+
+.body p {
+  margin-bottom: 24px;
+}
+
+.body ul,
+.body ol {
+  margin: 0 0 24px 24px;
+}
+
+.body li {
+  margin-bottom: 10px;
+}
+
+.body strong {
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.body a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.body a:hover {
+  opacity: 0.75;
+}
+
+.body blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--color-heading);
+  border-left: 2px solid var(--color-accent);
+  margin: 36px 0;
+  padding: 4px 0 4px 28px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.7rem;
+  }
+}
