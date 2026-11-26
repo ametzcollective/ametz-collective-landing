@@ -48,6 +48,8 @@ const IndexPage = ({ data }) => {
           autoPlay
           muted
           playsInline
+          preload="auto"
+          poster="/img/porto-poster.jpg"
           aria-hidden="true"
         />
         <div className={styles.heroScrim} aria-hidden="true" />
